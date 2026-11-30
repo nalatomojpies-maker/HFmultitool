@@ -2,7 +2,7 @@
 
 Narzędzie dla krótkofalowców w jednym pliku `index.html`, bez instalacji. Wersja polska i angielska (przełącznik PL/EN).
 
-**Strona:** https://nalatomojpies-maker.github.io/hf-multitool/
+**Strona:** https://nalatomojpies-maker.github.io/HFmultitool/
 
 ## Działy
 
